@@ -3,8 +3,8 @@
 تطبيق أندرويد باللغة العربية (RTL) لعداد الفريمات ومسرّع الألعاب مع شريط جانبي عائم (Overlay) بفيزياء زنبركية ناعمة.
 
 ## التحميل المباشر
-حمّل أحدث نسخة APK من صفحة **Releases**:
-- الإصدار الحالي: `v2.0.0` (`fps-pulse-meter-v2.apk`)
+- **[تحميل ملف APK مباشرة (v2.0.0 — 45 KB)](https://github.com/malekmohamedhefny343-a11y/fps-pulse-meter/raw/main/releases/fps-pulse-meter-v2.apk)**
+- أو عبر صفحة الملف: [releases/fps-pulse-meter-v2.apk](https://github.com/malekmohamedhefny343-a11y/fps-pulse-meter/blob/main/releases/fps-pulse-meter-v2.apk)
 
 ## المميزات والمقاسات
 - مقبض حافة مخفي بلون `#00E5FF` (شفافية `55%`) بمساحة التقاط لمس `20dp` وتحريك عمودي بعد ضغط مطوّل `350ms`.
